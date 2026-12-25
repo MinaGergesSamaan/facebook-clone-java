@@ -13,7 +13,10 @@ A small social network written in Java for the Programming II course (Fall 2024)
 
 ## My part
 
-This was a team project. My parts were the `User` class and the notification class, in both the console and the GUI versions.
+This was a team project. My parts were the `User` and `Notifications` classes, in both the console and the GUI versions:
+
+- **`User`**: registration and login, input validation (email, mobile, password strength), profiles, friends and pending requests, birthdays, and liked posts. It also saves the user's data at registration and after the profile, pending requests and birthday screens, through the shared `save` class.
+- **`Notifications`**: alerts for friend requests and suggestions, messages, comments, replies, reactions, tags and birthdays.
 
 ## Project layout
 
